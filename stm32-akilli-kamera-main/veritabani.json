@@ -1,0 +1,102 @@
+{
+    "_default": {
+        "1": {
+            "tarih_saat": "2026-12-06 22:42:56",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_224256.jpg"
+        },
+        "2": {
+            "tarih_saat": "2026-12-06 23:39:17",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_233917.jpg"
+        },
+        "3": {
+            "tarih_saat": "2026-12-06 23:40:03",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_234003.jpg"
+        },
+        "4": {
+            "tarih_saat": "2026-12-06 23:40:07",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_234007.jpg"
+        },
+        "5": {
+            "tarih_saat": "2026-12-07 00:14:31",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_001431.jpg"
+        },
+        "6": {
+            "tarih_saat": "2026-12-10 20:14:08",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_201408.jpg"
+        },
+        "7": {
+            "tarih_saat": "2026-12-10 20:35:53",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_203553.jpg"
+        },
+        "8": {
+            "tarih_saat": "2026-12-11 09:37:07",
+            "hareket_skoru": 1362,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_093707.jpg"
+        },
+        "9": {
+            "tarih_saat": "2026-12-11 09:37:10",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_093710.jpg"
+        },
+        "10": {
+            "tarih_saat": "2026-12-11 09:37:26",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_093726.jpg"
+        },
+        "11": {
+            "tarih_saat": "2026-12-11 09:37:39",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_093739.jpg"
+        },
+        "12": {
+            "tarih_saat": "2026-12-11 09:37:51",
+            "hareket_skoru": 947,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_093751.jpg"
+        },
+        "13": {
+            "tarih_saat": "2026-12-11 09:38:04",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_093804.jpg"
+        },
+        "14": {
+            "tarih_saat": "2026-12-11 09:38:05",
+            "hareket_skoru": 0,
+            "led_durumu": "KAPALI",
+            "tetikleyici": "Manuel_Test_Tusu",
+            "goruntu_dosyasi": "kayit_093805.jpg"
+        }
+    }
+}
